@@ -13,6 +13,7 @@ const DEFAULT_NAV_ITEMS = [
  { id: 'h3', label: 'Tools', link: '/tools' },
  { id: 'h4', label: 'Pricing', link: '/pricing' },
  { id: 'h5', label: 'Blog', link: '/blog' },
+ { id: 'h7', label: 'Unlock', link: '/unlock' },
  { id: 'h6', label: 'Dashboard', link: '/dashboard' },
 ]
 

@@ -16,7 +16,7 @@
       "max_instances": 1,
       // Docker build args. Next.js inlines NEXT_PUBLIC_* at build time, so set them here, then redeploy.
       "image_vars": {
-        "NEXT_PUBLIC_BASE_URL": "https://procreators.its4shamim.workers.dev",
+        "NEXT_PUBLIC_BASE_URL": "https://procreators.io",
         "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": ""
       }
     }

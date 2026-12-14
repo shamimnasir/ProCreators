@@ -20,6 +20,7 @@ export function Header({ isLoggedIn, userName, mobileMenuOpen, setMobileMenuOpen
  <Link href="/tools" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">Tools</Link>
  <Link href="/pricing" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">Pricing</Link>
  <Link href="/blog" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">Blog</Link>
+ <Link href="/unlock" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">Unlock</Link>
  <Link href="/dashboard" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">Dashboard</Link>
  </nav>
 
@@ -60,6 +61,7 @@ export function Header({ isLoggedIn, userName, mobileMenuOpen, setMobileMenuOpen
  <Link href="/tools" className="block text-muted-foreground hover:text-foreground transition-colors">Tools</Link>
  <Link href="/pricing" className="block text-muted-foreground hover:text-foreground transition-colors">Pricing</Link>
  <Link href="/blog" className="block text-muted-foreground hover:text-foreground transition-colors">Blog</Link>
+ <Link href="/unlock" className="block text-muted-foreground hover:text-foreground transition-colors">Unlock</Link>
  <Link href="/dashboard" className="block text-muted-foreground hover:text-foreground transition-colors">Dashboard</Link>
  <div className="pt-4 border-t border-white/30 space-y-3">
  {isLoggedIn ? (

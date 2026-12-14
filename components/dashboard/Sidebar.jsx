@@ -62,6 +62,7 @@ import {
   Baby,
   FileQuestion
 } from 'lucide-react'
+import { LockOpen } from 'lucide-react'
 
 // Admin emails that can access the admin panel
 const ADMIN_EMAILS = [
@@ -146,6 +147,7 @@ const navigation = [
     ]
   },
   { name: 'Library', href: '/dashboard/library', icon: Library },
+  { name: 'X Unlock Pages', href: '/unlock', icon: LockOpen },
   { name: 'Profile', href: '/dashboard/profile', icon: User },
   { name: 'Billing', href: '/dashboard/billing', icon: CreditCard },
   {
