@@ -49,6 +49,7 @@ import {
   Star,
   Award
 } from 'lucide-react'
+import { LockOpen } from 'lucide-react'
 
 const navigation = [
   { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
@@ -107,6 +108,7 @@ const navigation = [
     children: []
   },
   { name: 'Library', href: '/dashboard/library', icon: Library },
+  { name: 'X Unlock Pages', href: '/unlock', icon: LockOpen },
   { name: 'Profile', href: '/dashboard/profile', icon: User },
   { name: 'Billing', href: '/dashboard/billing', icon: CreditCard },
 ]
