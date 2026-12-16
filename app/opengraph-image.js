@@ -54,7 +54,7 @@ export default async function Image() {
               width: 60,
               height: 60,
               borderRadius: 16,
-              background: 'linear-gradient(135deg, #ea580c 0%, #db2777 100%)',
+              background: 'linear-gradient(135deg, #f2a93c 0%, #e2672a 55%, #b13805 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

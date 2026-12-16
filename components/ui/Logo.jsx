@@ -1,61 +1,61 @@
-// ProCreators Logo Component
-// Clean, professional logo with stylized "P" and radiating elements
+import { useId } from 'react'
 
-export function Logo({ className = "h-8 w-8", variant = "default", showText = true }) {
-  const iconOnly = variant === "icon"
-  
-  const LogoSVG = ({ size = className }) => (
+// ProCreators mark: the "P" with a small rising sun on a sunrise tile, amber
+// #f2a93c to burnt orange #b13805. It is the same mark the app at
+// banglacodes.com draws (owner's pick 2026-12-16, option A), so the studio and
+// the app read as one product. Geometry is on a 100-unit grid; the app's
+// 40-unit version is this scaled by 0.4. The gradient id is per instance: a
+// page can draw the logo in the header and the footer, and if one copy is
+// hidden (display:none on phones) a shared id would leave the other unpainted.
+function SunriseMark({ className }) {
+  const grad = `pc-tile-${useId().replace(/[^a-zA-Z0-9]/g, '')}`
+  return (
     <svg
       viewBox="0 0 100 100"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      className={size}
+      className={`shrink-0 ${className}`}
+      aria-hidden="true"
     >
-      {/* Background circle with gradient */}
-      <rect x="5" y="5" width="90" height="90" rx="22" fill="url(#bgGradient)" />
-      
-      {/* Main "P" letterform */}
+      <defs>
+        <linearGradient id={grad} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#f2a93c" />
+          <stop offset="0.55" stopColor="#e2672a" />
+          <stop offset="1" stopColor="#b13805" />
+        </linearGradient>
+      </defs>
+      {/* tile */}
+      <rect width="100" height="100" rx="28.75" fill={`url(#${grad})`} />
+      {/* soft top highlight so the tile does not read flat */}
+      <path d="M0 28.75A28.75 28.75 0 0 1 28.75 0h42.5A28.75 28.75 0 0 1 100 28.75V37.5H0Z" fill="#ffffff" opacity="0.1" />
+      {/* the P */}
       <path
-        d="M32 28 L32 72 M32 28 L54 28 C64 28 72 36 72 46 C72 56 64 64 54 64 L32 64"
-        stroke="white"
+        d="M32 28V72M32 28H54C64 28 72 36 72 46C72 56 64 64 54 64H32"
+        stroke="#ffffff"
         strokeWidth="8"
         strokeLinecap="round"
         strokeLinejoin="round"
-        fill="none"
       />
-      
-      {/* Radiating star/spark accent - top right */}
-      <path
-        d="M68 22 L70 28 L76 28 L71 32 L73 38 L68 34 L63 38 L65 32 L60 28 L66 28 Z"
-        fill="white"
-        opacity="0.9"
-      />
-      
-      {/* Small accent dots */}
-      <circle cx="76" cy="44" r="3" fill="white" opacity="0.6" />
-      <circle cx="72" cy="54" r="2" fill="white" opacity="0.4" />
-      
-      <defs>
-        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#7c3aed" />
-          <stop offset="50%" stopColor="#8b5cf6" />
-          <stop offset="100%" stopColor="#a78bfa" />
-        </linearGradient>
-      </defs>
+      {/* the sun */}
+      <circle cx="79" cy="21" r="6" fill="#fff8e6" />
     </svg>
   )
-  
-  if (iconOnly) {
-    return <LogoSVG />
+}
+
+export function Logo({ className = "h-8 w-8", variant = "default", showText = true }) {
+  if (variant === "icon") {
+    return <SunriseMark className={className} />
   }
-  
-  // Full logo with text
+
+  // Full logo with text. "Creators" takes the tile's burnt orange, as on the
+  // app; #b13805 measures 6.1:1 on white and 5.6:1 on the page background
+  // #f1f5f9, so it passes as text.
   return (
     <div className="flex items-center gap-2">
-      <LogoSVG />
+      <SunriseMark className={className} />
       {showText && (
         <span className="text-xl font-bold text-foreground">
-          ProCreators
+          Pro<span className="text-[#b13805]">Creators</span>
         </span>
       )}
     </div>
@@ -64,49 +64,12 @@ export function Logo({ className = "h-8 w-8", variant = "default", showText = tr
 
 // Icon-only version for compact use
 export function LogoMark({ className = "h-10 w-10" }) {
-  return <Logo variant="icon" className={className} />
+  return <SunriseMark className={className} />
 }
 
 // Square logo icon for use in cards/buttons
 export function LogoIcon({ className = "h-10 w-10" }) {
-  return (
-    <svg
-      viewBox="0 0 100 100"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-    >
-      {/* Background */}
-      <rect x="5" y="5" width="90" height="90" rx="22" fill="url(#bgGradientIcon)" />
-      
-      {/* P letterform */}
-      <path
-        d="M32 28 L32 72 M32 28 L54 28 C64 28 72 36 72 46 C72 56 64 64 54 64 L32 64"
-        stroke="white"
-        strokeWidth="8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-      />
-      
-      {/* Star accent */}
-      <path
-        d="M68 22 L70 28 L76 28 L71 32 L73 38 L68 34 L63 38 L65 32 L60 28 L66 28 Z"
-        fill="white"
-        opacity="0.9"
-      />
-      
-      <circle cx="76" cy="44" r="3" fill="white" opacity="0.6" />
-      
-      <defs>
-        <linearGradient id="bgGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#7c3aed" />
-          <stop offset="50%" stopColor="#8b5cf6" />
-          <stop offset="100%" stopColor="#a78bfa" />
-        </linearGradient>
-      </defs>
-    </svg>
-  )
+  return <SunriseMark className={className} />
 }
 
 export default Logo
