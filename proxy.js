@@ -129,7 +129,7 @@ export async function proxy(request) {
   //  - request host (same-origin)
   //  - process.env.NEXT_PUBLIC_BASE_URL (configured preview)
   //  - process.env.CORS_ORIGINS (comma-separated exact origins; '*' is ignored)
-    //  - procreators.io, www.procreators.io (production custom domain)
+  //  - studio.procreators.io (production address)
   //  - localhost (development only)
   let allowedOrigin = null
   if (pathname.startsWith('/api/')) {
@@ -162,7 +162,10 @@ export async function proxy(request) {
           // (Shared-hosting wildcards such as *.emergentagent.com were removed: anyone can host a
           // page there. The app's own host is always allowed above as same-origin.)
 
-          const TRUSTED_DOMAINS = ['procreators.io', 'www.procreators.io']
+          // Only the studio's own address. procreators.io becomes the app (a different
+          // product, 2026-12-17), so its pages must not get credentialed calls here;
+          // while the studio still answers on procreators.io, same-origin covers it.
+          const TRUSTED_DOMAINS = ['studio.procreators.io']
           if (TRUSTED_DOMAINS.includes(originHost)) {
             allowedHosts.add(originHost)
           }

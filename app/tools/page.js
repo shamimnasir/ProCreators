@@ -14,11 +14,11 @@ export async function generateMetadata() {
  title: { absolute: title },
  description: description,
  keywords: seo.keywords || 'KDP AI tools, Etsy printable AI, ebook creator, KDP cover designer, journal maker, coloring book AI',
- alternates: { canonical: 'https://procreators.io/tools' },
+ alternates: { canonical: 'https://studio.procreators.io/tools' },
  openGraph: {
  title: title,
  description: description,
- url: 'https://procreators.io/tools',
+ url: 'https://studio.procreators.io/tools',
  },
  }
 }

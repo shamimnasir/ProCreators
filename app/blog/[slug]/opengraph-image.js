@@ -123,7 +123,7 @@ export default async function Image({ params }) {
             <span>·</span>
             <span>{readTime}</span>
           </div>
-          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>procreators.io/blog</div>
+          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>studio.procreators.io/blog</div>
         </div>
       </div>
     ),

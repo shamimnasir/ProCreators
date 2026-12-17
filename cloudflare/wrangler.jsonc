@@ -4,6 +4,14 @@
   "main": "src/index.js",
   "compatibility_date": "2026-10-28",
   "observability": { "enabled": true },
+  // The studio's own address from 2026-12-17: procreators.io becomes the app
+  // (option B, BanglaCodes repo tasks/go-live-2026-12-16.md). It answers on
+  // both until the app takes procreators.io, then that line goes and the app's
+  // Worker sends the studio's old paths here.
+  "routes": [
+    { "pattern": "studio.procreators.io", "custom_domain": true },
+    { "pattern": "procreators.io", "custom_domain": true }
+  ],
   "containers": [
     {
       "class_name": "ProCreatorsApp",
@@ -16,7 +24,7 @@
       "max_instances": 1,
       // Docker build args. Next.js inlines NEXT_PUBLIC_* at build time, so set them here, then redeploy.
       "image_vars": {
-        "NEXT_PUBLIC_BASE_URL": "https://procreators.io",
+        "NEXT_PUBLIC_BASE_URL": "https://studio.procreators.io",
         "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": ""
       }
     }

@@ -12,7 +12,7 @@ const etsyPageJsonLd = {
  '@type': 'WebPage',
  name: 'AI Tool for Etsy Printable Sellers',
  description: 'ProCreators helps Etsy sellers create complete printable products, planners, journals, coloring pages, worksheets, in under 30 minutes.',
- url: 'https://procreators.io/for-etsy-sellers',
+ url: 'https://studio.procreators.io/for-etsy-sellers',
 }
 
 const features = [

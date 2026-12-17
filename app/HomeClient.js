@@ -87,7 +87,7 @@ const softwareAppJsonLd = {
  { '@type': 'Offer', name: 'Publisher Plan', price: '29', priceCurrency: 'USD', billingIncrement: 'P1M', description: '10 complete products per month, unlimited covers, KDP export.' },
  { '@type': 'Offer', name: 'Pro Publisher Plan', price: '59', priceCurrency: 'USD', billingIncrement: 'P1M', description: '30 complete products per month, niche research tool, priority support.' },
  ],
- url: 'https://procreators.io',
+ url: 'https://studio.procreators.io',
 }
 
 export default function HomeClient() {

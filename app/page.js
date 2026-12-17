@@ -16,7 +16,7 @@ export async function generateMetadata() {
   const headersList = await headers()
   const host = headersList.get('x-forwarded-host') || headersList.get('host') || ''
   const protocol = headersList.get('x-forwarded-proto') || 'https'
-  const detectedBase = host ? `${protocol}://${host}` : (process.env.NEXT_PUBLIC_BASE_URL || 'https://procreators.io')
+  const detectedBase = host ? `${protocol}://${host}` : (process.env.NEXT_PUBLIC_BASE_URL || 'https://studio.procreators.io')
   
   console.log('[Homepage] generateMetadata called, title:', seo.title, 'baseUrl:', detectedBase)
   

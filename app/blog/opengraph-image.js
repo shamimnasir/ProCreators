@@ -61,7 +61,7 @@ export default async function Image() {
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <div style={{ fontSize: 22, color: '#334155' }}>Niche research &middot; Pricing &middot; Covers &middot; Etsy SEO</div>
-          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>procreators.io/blog</div>
+          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>studio.procreators.io/blog</div>
         </div>
       </div>
     ),

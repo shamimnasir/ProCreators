@@ -77,7 +77,7 @@ export default async function Image() {
               </div>
             ))}
           </div>
-          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>procreators.io/for-kdp-publishers</div>
+          <div style={{ fontSize: 22, color: '#1e293b', fontWeight: 800 }}>studio.procreators.io/for-kdp-publishers</div>
         </div>
       </div>
     ),

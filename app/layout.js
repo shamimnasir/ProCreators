@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 // Global metadata, page-level generateMetadata may override.
 export const metadata = {
- metadataBase: new URL('https://procreators.io'),
+ metadataBase: new URL('https://studio.procreators.io'),
  title: {
  default: 'ProCreators. AI Publishing Studio for Amazon KDP & Etsy Sellers',
  template: '%s | ProCreators'
@@ -31,7 +31,7 @@ export const metadata = {
  'digital product creator AI',
  'KDP niche research tool'
  ],
- authors: [{ name: 'ProCreators', url: 'https://procreators.io' }],
+ authors: [{ name: 'ProCreators', url: 'https://studio.procreators.io' }],
  creator: 'ProCreators',
  robots: {
  index: true,
@@ -41,7 +41,7 @@ export const metadata = {
  openGraph: {
  type: 'website',
  locale: 'en_US',
- url: 'https://procreators.io',
+ url: 'https://studio.procreators.io',
  siteName: 'ProCreators',
  title: 'ProCreators. AI Publishing Studio for Amazon KDP & Etsy Sellers',
  description: 'Create complete KDP and Etsy products in under 30 minutes. Ebook, cover, interior pages, and Amazon listing, done in one session.'
@@ -67,10 +67,10 @@ const organizationJsonLd = {
  '@graph': [
  {
  '@type': 'Organization',
- '@id': 'https://procreators.io/#organization',
+ '@id': 'https://studio.procreators.io/#organization',
  name: 'ProCreators',
- url: 'https://procreators.io',
- logo: 'https://procreators.io/logo.png',
+ url: 'https://studio.procreators.io',
+ logo: 'https://studio.procreators.io/logo.png',
  description: 'AI-powered publishing studio for Amazon KDP and Etsy sellers. Creates complete digital products, ebooks, journals, planners, coloring books, in under 30 minutes.',
  sameAs: [
  'https://twitter.com/ProCreatorsIO',
@@ -79,11 +79,11 @@ const organizationJsonLd = {
  },
  {
  '@type': 'WebSite',
- '@id': 'https://procreators.io/#website',
- url: 'https://procreators.io',
+ '@id': 'https://studio.procreators.io/#website',
+ url: 'https://studio.procreators.io',
  name: 'ProCreators',
  description: 'AI publishing studio for KDP and Etsy sellers',
- publisher: { '@id': 'https://procreators.io/#organization' }
+ publisher: { '@id': 'https://studio.procreators.io/#organization' }
  }
  ]
 }

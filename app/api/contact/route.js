@@ -129,9 +129,9 @@ export async function POST(request) {
             
             <p>In the meantime, feel free to explore our resources:</p>
             <ul style="padding-left: 20px; color: #6b7280;">
-              <li><a href="https://procreators.io/docs" style="color: #667eea;">Documentation</a> - Step-by-step guides</li>
-              <li><a href="https://procreators.io/faq" style="color: #667eea;">FAQ</a> - Common questions answered</li>
-              <li><a href="https://procreators.io/tools" style="color: #667eea;">All Tools</a> - Explore 60+ AI tools</li>
+              <li><a href="https://studio.procreators.io/docs" style="color: #667eea;">Documentation</a> - Step-by-step guides</li>
+              <li><a href="https://studio.procreators.io/faq" style="color: #667eea;">FAQ</a> - Common questions answered</li>
+              <li><a href="https://studio.procreators.io/tools" style="color: #667eea;">All Tools</a> - Explore 60+ AI tools</li>
             </ul>
             
             <p style="margin-top: 20px;">Best regards,<br><strong>The ProCreators Team</strong></p>
@@ -142,9 +142,9 @@ export async function POST(request) {
               ProCreators - AI-Powered Content Creation Platform
             </p>
             <p style="color: #6b7280; margin: 10px 0 0 0; font-size: 12px;">
-              <a href="https://procreators.io" style="color: #667eea;">Website</a> • 
-              <a href="https://procreators.io/tools" style="color: #667eea;">Tools</a> • 
-              <a href="https://procreators.io/pricing" style="color: #667eea;">Pricing</a>
+              <a href="https://studio.procreators.io" style="color: #667eea;">Website</a> • 
+              <a href="https://studio.procreators.io/tools" style="color: #667eea;">Tools</a> • 
+              <a href="https://studio.procreators.io/pricing" style="color: #667eea;">Pricing</a>
             </p>
           </div>
         </body>

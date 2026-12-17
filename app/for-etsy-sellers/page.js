@@ -3,11 +3,11 @@ import EtsySellersClient from './EtsySellersClient'
 export const metadata = {
  title: 'AI Tool for Etsy Printable Sellers. Create Listings 10x Faster',
  description: 'Create Etsy-ready planners, journals, coloring pages, and worksheets with AI. Complete product in under 30 minutes. High-res PDF download. First product free.',
- alternates: { canonical: 'https://procreators.io/for-etsy-sellers' },
+ alternates: { canonical: 'https://studio.procreators.io/for-etsy-sellers' },
  openGraph: {
  title: 'Create Etsy Printables 10x Faster With AI',
  description: 'ProCreators designs your complete Etsy printable product in under 30 minutes. Download. List. Earn.',
- url: 'https://procreators.io/for-etsy-sellers',
+ url: 'https://studio.procreators.io/for-etsy-sellers',
  type: 'website',
  },
  twitter: {

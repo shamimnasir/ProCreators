@@ -123,7 +123,7 @@ export default async function Image() {
               </div>
             ))}
           </div>
-          <div style={{ fontSize: 22, color: '#334155', fontWeight: 700 }}>procreators.io</div>
+          <div style={{ fontSize: 22, color: '#334155', fontWeight: 700 }}>studio.procreators.io</div>
         </div>
       </div>
     ),
