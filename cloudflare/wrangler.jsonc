@@ -4,13 +4,12 @@
   "main": "src/index.js",
   "compatibility_date": "2026-10-28",
   "observability": { "enabled": true },
-  // The studio's own address from 2026-12-17: procreators.io becomes the app
-  // (option B, BanglaCodes repo tasks/go-live-2026-12-16.md). It answers on
-  // both until the app takes procreators.io, then that line goes and the app's
-  // Worker sends the studio's old paths here.
+  // The studio's own address from 2026-12-17: procreators.io is the ProCreators
+  // app now (option B, BanglaCodes repo tasks/go-live-2026-12-16.md), and the
+  // app's Worker sends the studio's old paths there to this address. Never add
+  // procreators.io back here: a deploy would take it from the app.
   "routes": [
-    { "pattern": "studio.procreators.io", "custom_domain": true },
-    { "pattern": "procreators.io", "custom_domain": true }
+    { "pattern": "studio.procreators.io", "custom_domain": true }
   ],
   "containers": [
     {
