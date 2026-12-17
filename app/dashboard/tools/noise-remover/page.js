@@ -328,7 +328,7 @@ export default function NoiseRemoverPage() {
                 <Button
                   onClick={handleRemoveNoise}
                   disabled={isLoading || !audioFile}
-                  className="flex-1 h-14 text-lg bg-gradient-to-r from-purple-500 to-violet-500 hover:from-purple-600 hover:to-violet-600"
+                  className="flex-1 h-14 text-lg bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                 >
                   {isLoading ? (
                     <>
@@ -430,7 +430,7 @@ export default function NoiseRemoverPage() {
                   </Button>
                   <Button
                     size="icon"
-                    className={`h-14 w-14 rounded-full ${isComparing ? 'bg-green-600 hover:bg-green-700' : 'bg-purple-600 hover:bg-purple-700'}`}
+                    className={`h-14 w-14 rounded-full ${isComparing ? 'bg-green-600 hover:bg-green-700' : 'bg-sunrise-600 hover:bg-sunrise-700'}`}
                     onClick={togglePlay}
                   >
                     {isPlaying ? <Pause className="h-6 w-6" /> : <Play className="h-6 w-6 ml-0.5" />}
@@ -450,7 +450,7 @@ export default function NoiseRemoverPage() {
           {processedAudioUrl && (
             <Card>
               <CardContent className="pt-6">
-                <Button onClick={downloadAudio} className="w-full bg-gradient-to-r from-purple-500 to-violet-500 hover:from-purple-600 hover:to-violet-600">
+                <Button onClick={downloadAudio} className="w-full bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600">
                   <Download className="h-4 w-4 mr-2" />
                   Download Clean Audio
                 </Button>

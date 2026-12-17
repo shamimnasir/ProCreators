@@ -1031,7 +1031,7 @@ export default function ThumbnailMakerPage() {
                             variant={customFace ? "outline" : "default"}
                             size="sm"
                             onClick={() => customFaceInputRef.current?.click()}
-                            className={customFace ? '' : 'bg-violet-600 hover:bg-violet-700'}
+                            className={customFace ? '' : 'bg-sunrise-600 hover:bg-sunrise-700'}
                           >
                             <Upload className="h-4 w-4 mr-1" />
                             {customFace ? 'Change' : 'Upload'}
@@ -1465,7 +1465,7 @@ export default function ThumbnailMakerPage() {
                       <Button 
                         onClick={exportWithText}
                         disabled={textLayers.length === 0}
-                        className="w-full h-12 text-lg bg-gradient-to-r from-blue-500 to-indigo-500 hover:from-blue-600 hover:to-indigo-600"
+                        className="w-full h-12 text-lg bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                         size="lg"
                       >
                         <Download className="h-5 w-5 mr-2" />
@@ -1543,7 +1543,7 @@ export default function ThumbnailMakerPage() {
                   </div>
                   {/* Prominent Add Text Overlay Button */}
                   <Button
-                    className="w-full h-12 text-base font-semibold bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transition-all"
+                    className="w-full h-12 text-base font-semibold bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600 text-white shadow-lg hover:shadow-xl transition-all"
                     onClick={() => loadImageToEditor(generatedThumbnail)}
                   >
                     <Type className="h-5 w-5 mr-2" />

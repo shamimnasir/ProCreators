@@ -983,7 +983,7 @@ export default function UGCStudioPage() {
             <Button
               onClick={handleGenerateAiAvatar}
               disabled={generatingAiAvatar || (aiAvatarPreset === 'custom' && !aiAvatarPrompt.trim())}
-              className="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+              className="w-full bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
             >
               {generatingAiAvatar ? (
                 <><Loader2 className="w-4 h-4 mr-2 animate-spin" /> Generating AI Avatar (~30s)...</>
@@ -1554,7 +1554,7 @@ export default function UGCStudioPage() {
                 size="sm"
                 onClick={handleGenerateAllVideos}
                 disabled={Object.keys(generatingSegments).length > 0}
-                className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+                className="bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
               >
                 <Play className="w-3.5 h-3.5 mr-1.5" /> Generate All Clips
               </Button>
@@ -1853,7 +1853,7 @@ export default function UGCStudioPage() {
                   <Button
                     size="lg"
                     onClick={handleRenderFinal}
-                    className="bg-gradient-to-r from-primary to-purple-500 hover:opacity-90"
+                    className="bg-gradient-to-r from-primary to-sunrise-500 hover:opacity-90"
                   >
                     <Film className="w-4 h-4 mr-2" />
                     Render Final Video

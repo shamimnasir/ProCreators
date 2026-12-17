@@ -209,7 +209,7 @@ export default function FortuneTellerPage() {
                 <CreditCostBadge toolId="fortune-teller" />
                 <Button 
                   size="lg" 
-                  className="flex-1 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700" 
+                  className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600" 
                   onClick={handleGenerate} 
                   disabled={generating}
                 >

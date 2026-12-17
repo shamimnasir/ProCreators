@@ -401,14 +401,14 @@ export default function EmailCampaignPage() {
                 <Button 
                   variant={mode === 'easy' ? 'default' : 'outline'}
                   onClick={() => setMode('easy')}
-                  className={mode === 'easy' ? 'bg-purple-600 hover:bg-purple-700' : ''}
+                  className={mode === 'easy' ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}
                 >
                   🌟 Easy Mode
                 </Button>
                 <Button 
                   variant={mode === 'pro' ? 'default' : 'outline'}
                   onClick={() => setMode('pro')}
-                  className={mode === 'pro' ? 'bg-purple-600 hover:bg-purple-700' : ''}
+                  className={mode === 'pro' ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}
                 >
                   🚀 Pro Mode
                 </Button>
@@ -441,8 +441,8 @@ export default function EmailCampaignPage() {
                               }}
                               className={`p-3 rounded-lg border text-left transition-all ${
                                 campaignType === campaign.id
-                                  ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
-                                  : 'border-muted hover:border-purple-300'
+                                  ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
+                                  : 'border-muted hover:border-sunrise-300'
                               }`}
                             >
                               <div className="flex items-center gap-2">
@@ -772,7 +772,7 @@ export default function EmailCampaignPage() {
                     <Button 
                     onClick={handleGenerate} 
                     disabled={generating || !brandName}
-                    className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+                    className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                     size="lg"
                   >
                     {generating ? (
@@ -825,7 +825,7 @@ export default function EmailCampaignPage() {
                         key={idx}
                         variant={activeEmail === idx ? 'default' : 'outline'}
                         onClick={() => setActiveEmail(idx)}
-                        className={activeEmail === idx ? 'bg-purple-600 hover:bg-purple-700' : ''}
+                        className={activeEmail === idx ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}
                         size="sm"
                       >
                         <Mail className="h-3 w-3 mr-1" />
@@ -975,7 +975,7 @@ export default function EmailCampaignPage() {
                         </CardHeader>
                         <CardContent>
                           <div className="flex items-center gap-4">
-                            <Button className="bg-gradient-to-r from-purple-600 to-pink-600">
+                            <Button className="bg-gradient-to-r from-sunrise-600 to-sunrise-500">
                               {result.data.emails[activeEmail].ctaButton}
                             </Button>
                             <span className="text-sm text-muted-foreground">
@@ -1014,7 +1014,7 @@ export default function EmailCampaignPage() {
                     <Button 
                       onClick={handleGenerate}
                       disabled={generating}
-                      className="bg-purple-600 hover:bg-purple-700"
+                      className="bg-sunrise-600 hover:bg-sunrise-700"
                     >
                       <Wand2 className="h-4 w-4 mr-2" /> Regenerate
                     </Button>

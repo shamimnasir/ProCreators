@@ -70,7 +70,7 @@ export default function AmazonListingLandingClient() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
               <Link href="/pricing">
-                <Button size="lg" variant="outline" className="text-lg px-8 py-6 glass-btn border-2 border-purple-400/50 hover:border-purple-500 text-purple-700 rounded-2xl">See Plans</Button>
+                <Button size="lg" variant="outline" className="text-lg px-8 py-6 glass-btn border-2 border-sunrise-400/50 hover:border-sunrise-500 text-sunrise-700 rounded-2xl">See Plans</Button>
               </Link>
             </div>
             <p className="text-sm text-muted-foreground">First listing is free. No credit card. Copy-paste ready for your KDP or Etsy dashboard.</p>

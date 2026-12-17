@@ -18,6 +18,23 @@ module.exports = {
     	},
     	extend: {
     		colors: {
+    			// The sunrise scale, from the logo tile (amber #f2a93c, burnt
+    			// orange #b13805). It replaces purple on buttons so the studio
+    			// matches the app at banglacodes.com. White text measures 3.9:1
+    			// on 500 (purple-500 was 4.0), 5.2:1 on 600 and 6.1:1 on 700.
+    			sunrise: {
+    				'50': '#fff7ed',
+    				'100': '#feead3',
+    				'200': '#fcd5a6',
+    				'300': '#f6b26b',
+    				'400': '#ec8a3a',
+    				'500': '#d9581f',
+    				'600': '#c2410c',
+    				'700': '#b13805',
+    				'800': '#8f2f0a',
+    				'900': '#74280c',
+    				'950': '#431407'
+    			},
     			border: 'hsl(var(--border))',
     			input: 'hsl(var(--input))',
     			ring: 'hsl(var(--ring))',

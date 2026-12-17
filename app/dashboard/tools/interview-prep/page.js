@@ -337,7 +337,7 @@ function QuestionCard({ question, index, isActive, onSelect, onAnswer }) {
         {question.tips && (
           <button 
             onClick={(e) => { e.stopPropagation(); setShowTips(!showTips) }}
-            className="text-xs text-indigo-600 hover:text-indigo-800 flex items-center gap-1"
+            className="text-xs text-sunrise-600 hover:text-sunrise-800 flex items-center gap-1"
           >
             <Lightbulb className="h-3 w-3" />
             {showTips ? 'Hide tip' : 'Show tip'}

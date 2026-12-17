@@ -851,10 +851,10 @@ Senior Software Engineer at Google (2020 - Present)
                   <Select value={industry} onValueChange={setIndustry}><SelectTrigger><SelectValue /></SelectTrigger><SelectContent>{JOB_INDUSTRIES.map(i => <SelectItem key={i.id} value={i.id}>{i.name}</SelectItem>)}</SelectContent></Select>
                 </div>
                 <div className="space-y-2"><Label>Color Theme</Label>
-                  <div className="grid grid-cols-6 gap-2">{RESUME_TEMPLATES.map(t => <Button key={t.id} variant={template === t.id ? 'default' : 'outline'} className={`h-auto py-2 flex flex-col items-center text-xs ${template === t.id ? 'ring-2 ring-indigo-500' : ''}`} onClick={() => setTemplate(t.id)}><span className="text-lg">{t.icon}</span><span>{t.name}</span></Button>)}</div>
+                  <div className="grid grid-cols-6 gap-2">{RESUME_TEMPLATES.map(t => <Button key={t.id} variant={template === t.id ? 'default' : 'outline'} className={`h-auto py-2 flex flex-col items-center text-xs ${template === t.id ? 'ring-2 ring-sunrise-500' : ''}`} onClick={() => setTemplate(t.id)}><span className="text-lg">{t.icon}</span><span>{t.name}</span></Button>)}</div>
                 </div>
                 <div className="space-y-2"><Label>Layout</Label>
-                  <div className="grid grid-cols-4 gap-2">{LAYOUT_STYLES.map(l => <Button key={l.id} variant={layout === l.id ? 'default' : 'outline'} className={`h-auto py-2 flex flex-col items-center text-xs ${layout === l.id ? 'ring-2 ring-indigo-500' : ''}`} onClick={() => setLayout(l.id)}><span className="text-lg">{l.icon}</span><span>{l.name}</span></Button>)}</div>
+                  <div className="grid grid-cols-4 gap-2">{LAYOUT_STYLES.map(l => <Button key={l.id} variant={layout === l.id ? 'default' : 'outline'} className={`h-auto py-2 flex flex-col items-center text-xs ${layout === l.id ? 'ring-2 ring-sunrise-500' : ''}`} onClick={() => setLayout(l.id)}><span className="text-lg">{l.icon}</span><span>{l.name}</span></Button>)}</div>
                 </div>
               </CardContent>
             </Card>
@@ -961,7 +961,7 @@ Senior Software Engineer at Google (2020 - Present)
             <CreditCostBadge toolId="resume-builder" />
 
 
-            <Button size="lg" className="flex-1 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 h-14 text-lg" onClick={handleGenerate} disabled={generating || (!rawInfo && !personalInfo.name)}>
+            <Button size="lg" className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600 h-14 text-lg" onClick={handleGenerate} disabled={generating || (!rawInfo && !personalInfo.name)}>
             {generating ? <><Loader2 className="mr-2 h-6 w-6 animate-spin" />Creating Resume...</> : <><Wand2 className="mr-2 h-6 w-6" />Generate Professional Resume</>}
           </Button>
 

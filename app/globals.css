@@ -19,7 +19,7 @@
     --secondary-foreground: 220 15% 25%;
     --muted: 210 20% 94%;
     --muted-foreground: 220 10% 46%;
-    --accent: 262 60% 50%;
+    --accent: 17 88% 40%; /* sunrise #c2410c, was purple; outline and ghost buttons turn this on hover */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;

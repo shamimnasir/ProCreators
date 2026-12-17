@@ -179,7 +179,7 @@ export function PricingSection() {
  ))}
  </ul>
  <Link href={tier.cta_href} aria-label={tier.cta_aria}>
- <Button className={`w-full font-bold py-6 rounded-xl ${tier.highlighted ? 'bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white shadow-lg glow-orange' : 'glass-btn border-2 border-purple-400/50 hover:border-purple-500 text-purple-700'}`}>
+ <Button className={`w-full font-bold py-6 rounded-xl ${tier.highlighted ? 'bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white shadow-lg glow-orange' : 'glass-btn border-2 border-sunrise-400/50 hover:border-sunrise-500 text-sunrise-700'}`}>
  {tier.cta_text}
  </Button>
  </Link>

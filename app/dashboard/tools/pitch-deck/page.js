@@ -950,7 +950,7 @@ export default function PitchDeckPage() {
                 {currentStep < totalSteps ? (
                   <Button
                     onClick={() => setCurrentStep(Math.min(totalSteps, currentStep + 1))}
-                    className="bg-purple-600 hover:bg-purple-700"
+                    className="bg-sunrise-600 hover:bg-sunrise-700"
                   >
                     Next <ChevronRight className="h-4 w-4 ml-2" />
                   </Button>
@@ -960,7 +960,7 @@ export default function PitchDeckPage() {
                     <Button
                       onClick={handleGenerate}
                       disabled={generating || !companyName}
-                      className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700"
+                      className="bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                     >
                       {generating ? (
                         <><Loader2 className="h-4 w-4 mr-2 animate-spin" /> Generating...</>
@@ -1016,7 +1016,7 @@ export default function PitchDeckPage() {
                         onClick={() => setActiveSlide(idx)}
                         className={`px-4 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all ${
                           activeSlide === idx
-                            ? 'bg-purple-600 text-white'
+                            ? 'bg-sunrise-600 text-white'
                             : 'bg-gray-100 hover:bg-gray-200'
                         }`}
                       >

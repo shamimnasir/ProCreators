@@ -946,7 +946,7 @@ export default function BusinessPlanPage() {
                     <Button
                       onClick={handleGenerate}
                       disabled={generating || !companyName}
-                      className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+                      className="bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                     >
                       {generating ? (
                         <><Loader2 className="h-4 w-4 mr-2 animate-spin" /> Generating...</>

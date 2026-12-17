@@ -884,7 +884,7 @@ export default function ImageEditorPage() {
               <button
                 onClick={() => setSelectedModel('nano-banana')}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-                  selectedModel === 'nano-banana' ? 'bg-white text-purple-600' : 'hover:bg-white/10'
+                  selectedModel === 'nano-banana' ? 'bg-white text-sunrise-600' : 'hover:bg-white/10'
                 }`}
               >
                 <Play className="h-4 w-4 inline mr-1" />
@@ -893,7 +893,7 @@ export default function ImageEditorPage() {
               <button
                 onClick={() => setSelectedModel('nano-banana-pro')}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-                  selectedModel === 'nano-banana-pro' ? 'bg-white text-purple-600' : 'hover:bg-white/10'
+                  selectedModel === 'nano-banana-pro' ? 'bg-white text-sunrise-600' : 'hover:bg-white/10'
                 }`}
               >
                 <Play className="h-4 w-4 inline mr-1" />
@@ -1002,8 +1002,8 @@ export default function ImageEditorPage() {
                             }}
                             className={`p-3 rounded-xl border-2 text-center transition-all hover:scale-105 ${
                               selectedStyle === style.id 
-                                ? 'border-violet-500 bg-violet-50 dark:bg-violet-950/30 shadow-lg shadow-violet-500/20' 
-                                : 'border-border hover:border-violet-300 bg-gradient-to-b from-violet-50/50 to-transparent dark:from-violet-950/20'
+                                ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30 shadow-lg shadow-sunrise-500/20' 
+                                : 'border-border hover:border-sunrise-300 bg-gradient-to-b from-sunrise-50/50 to-transparent dark:from-sunrise-950/20'
                             }`}
                             title={style.description}
                           >

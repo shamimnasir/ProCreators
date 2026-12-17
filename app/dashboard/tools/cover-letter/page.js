@@ -631,7 +631,7 @@ export default function CoverLetterPage() {
                         <Button
                           key={t.id}
                           variant={tone === t.id ? 'default' : 'outline'}
-                          className={`h-auto py-3 flex flex-col items-start text-left ${tone === t.id ? 'ring-2 ring-purple-500' : ''}`}
+                          className={`h-auto py-3 flex flex-col items-start text-left ${tone === t.id ? 'ring-2 ring-sunrise-500' : ''}`}
                           onClick={() => setTone(t.id)}
                         >
                           <span className="text-lg mb-1">{t.icon} {t.name}</span>
@@ -648,7 +648,7 @@ export default function CoverLetterPage() {
                         <Button
                           key={l.id}
                           variant={length === l.id ? 'default' : 'outline'}
-                          className={`h-auto py-2 flex flex-col ${length === l.id ? 'ring-2 ring-purple-500' : ''}`}
+                          className={`h-auto py-2 flex flex-col ${length === l.id ? 'ring-2 ring-sunrise-500' : ''}`}
                           onClick={() => setLength(l.id)}
                         >
                           <span>{l.name}</span>
@@ -665,7 +665,7 @@ export default function CoverLetterPage() {
                         <Button
                           key={t.id}
                           variant={theme === t.id ? 'default' : 'outline'}
-                          className={`h-auto py-2 flex flex-col ${theme === t.id ? 'ring-2 ring-purple-500' : ''}`}
+                          className={`h-auto py-2 flex flex-col ${theme === t.id ? 'ring-2 ring-sunrise-500' : ''}`}
                           onClick={() => setTheme(t.id)}
                         >
                           <div className={`w-6 h-6 rounded bg-gradient-to-r ${t.color} mb-1`} />
@@ -710,7 +710,7 @@ export default function CoverLetterPage() {
 
             <Button 
             size="lg" 
-            className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 h-14 text-lg"
+            className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600 h-14 text-lg"
             onClick={handleGenerate}
             disabled={generating || !fullName || !jobTitle || !companyName}
           >

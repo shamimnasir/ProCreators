@@ -619,8 +619,8 @@ export default function YouTubeCreatorPage() {
                           onClick={() => setHookType(hook.id)}
                           className={`p-3 rounded-lg border text-left transition-all ${
                             hookType === hook.id
-                              ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
-                              : 'border-muted hover:border-purple-300'
+                              ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
+                              : 'border-muted hover:border-sunrise-300'
                           }`}
                         >
                           <div className="flex items-center gap-2 mb-1">
@@ -682,8 +682,8 @@ export default function YouTubeCreatorPage() {
                         onClick={() => setScriptStructure(structure.id)}
                         className={`p-3 rounded-lg border text-left transition-all ${
                           scriptStructure === structure.id
-                            ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
-                            : 'border-muted hover:border-purple-300'
+                            ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
+                            : 'border-muted hover:border-sunrise-300'
                         }`}
                       >
                         <div className="flex items-center justify-between">

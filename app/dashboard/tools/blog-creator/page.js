@@ -599,7 +599,7 @@ function BlogCreatorInner() {
                         key={level.id}
                         onClick={() => setHumanizationLevel(level.id)}
                         className={`p-3 rounded-lg border-2 text-left transition-all ${
-                          humanizationLevel === level.id ? 'border-purple-500 bg-white' : 'border-transparent bg-white/50'
+                          humanizationLevel === level.id ? 'border-sunrise-500 bg-white' : 'border-transparent bg-white/50'
                         }`}
                       >
                         <div className="text-lg mb-1">{level.icon}</div>
@@ -618,7 +618,7 @@ function BlogCreatorInner() {
                             onClick={() => toggleTechnique(tech.id)}
                             className={`px-2 py-1 rounded text-xs transition-all ${
                               enabledTechniques.includes(tech.id)
-                                ? 'bg-purple-500 text-white'
+                                ? 'bg-sunrise-500 text-white'
                                 : 'bg-gray-100 text-gray-600'
                             }`}
                           >
@@ -763,7 +763,7 @@ function BlogCreatorInner() {
                       Apply {HUMANIZATION_LEVELS.find(l => l.id === humanizationLevel)?.name} humanization to improve AI detection scores
                     </p>
                   </div>
-                  <Button onClick={humanizeContent} disabled={humanizing} className="bg-white text-purple-600 hover:bg-gray-100">
+                  <Button onClick={humanizeContent} disabled={humanizing} className="bg-white text-sunrise-600 hover:bg-gray-100">
                     {humanizing ? <><Loader2 className="h-4 w-4 mr-2 animate-spin" />Humanizing...</> : <><Wand2 className="h-4 w-4 mr-2" />Humanize Now</>}
                   </Button>
                 </div>

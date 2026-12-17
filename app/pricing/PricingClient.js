@@ -361,7 +361,7 @@ export default function PricingClient() {
  ))}
  </ul>
  <Button
- className={`w-full mt-6 ${tier.popular && !isCurrentPlan ? 'bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600' : ''} ${isCurrentPlan ? 'bg-green-500 hover:bg-green-600' : ''}`}
+ className={`w-full mt-6 ${tier.popular && !isCurrentPlan ? 'bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600' : ''} ${isCurrentPlan ? 'bg-green-500 hover:bg-green-600' : ''}`}
  variant={tier.popular || isCurrentPlan ? 'default' : 'outline'}
  onClick={() => handleSubscribe(tier.id, tier.name)}
  disabled={loading === tier.id || isCurrentPlan}

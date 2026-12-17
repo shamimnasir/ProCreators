@@ -138,7 +138,7 @@ function AIVideoStudioPageContent() {
                 onClick={() => setStudioMode('stock')}
                 className={`px-5 py-3 rounded-lg font-semibold transition-all flex items-center gap-2 ${
                   studioMode === 'stock' 
-                    ? 'bg-white text-purple-700 shadow-lg' 
+                    ? 'bg-white text-sunrise-700 shadow-lg' 
                     : 'text-white/80 hover:text-white hover:bg-white/10'
                 }`}
               >
@@ -149,7 +149,7 @@ function AIVideoStudioPageContent() {
                 onClick={() => setStudioMode('ai')}
                 className={`px-5 py-3 rounded-lg font-semibold transition-all flex items-center gap-2 ${
                   studioMode === 'ai' 
-                    ? 'bg-white text-purple-700 shadow-lg' 
+                    ? 'bg-white text-sunrise-700 shadow-lg' 
                     : 'text-white/80 hover:text-white hover:bg-white/10'
                 }`}
               >
@@ -160,7 +160,7 @@ function AIVideoStudioPageContent() {
                 onClick={() => setStudioMode('cinematic')}
                 className={`px-5 py-3 rounded-lg font-semibold transition-all flex items-center gap-2 ${
                   studioMode === 'cinematic' 
-                    ? 'bg-white text-purple-700 shadow-lg' 
+                    ? 'bg-white text-sunrise-700 shadow-lg' 
                     : 'text-white/80 hover:text-white hover:bg-white/10'
                 }`}
               >

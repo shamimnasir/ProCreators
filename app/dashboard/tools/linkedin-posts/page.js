@@ -627,7 +627,7 @@ export default function SocialMediaPostCreator() {
                             <Button
                               key={format.id}
                               variant={postFormat === format.id ? 'default' : 'outline'}
-                              className={`h-auto py-2 px-2 flex flex-col items-center text-center ${postFormat === format.id ? 'ring-2 ring-purple-500 bg-purple-600 hover:bg-purple-700' : ''}`}
+                              className={`h-auto py-2 px-2 flex flex-col items-center text-center ${postFormat === format.id ? 'ring-2 ring-sunrise-500 bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                               onClick={() => setPostFormat(format.id)}
                             >
                               <span className="text-lg mb-0.5">{format.icon}</span>
@@ -648,7 +648,7 @@ export default function SocialMediaPostCreator() {
                     <Button
                       key={format.id}
                       variant={postFormat === format.id ? 'default' : 'outline'}
-                      className={`h-auto py-3 flex flex-col items-center text-center ${postFormat === format.id ? 'ring-2 ring-purple-500 bg-purple-600 hover:bg-purple-700' : ''}`}
+                      className={`h-auto py-3 flex flex-col items-center text-center ${postFormat === format.id ? 'ring-2 ring-sunrise-500 bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                       onClick={() => setPostFormat(format.id)}
                     >
                       <span className="text-2xl mb-1">{format.icon}</span>
@@ -682,7 +682,7 @@ export default function SocialMediaPostCreator() {
                         key={hook.id}
                         variant={hookStyle === hook.id ? 'default' : 'outline'}
                         size="sm"
-                        className={`h-auto py-2 px-2 flex flex-col items-start text-left ${hookStyle === hook.id ? 'bg-purple-600 hover:bg-purple-700' : ''}`}
+                        className={`h-auto py-2 px-2 flex flex-col items-start text-left ${hookStyle === hook.id ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                         onClick={() => setHookStyle(hook.id)}
                       >
                         <span className="font-medium text-[10px]">{hook.name}</span>
@@ -716,7 +716,7 @@ export default function SocialMediaPostCreator() {
                       <Button
                         key={t.id}
                         variant={tone === t.id ? 'default' : 'outline'}
-                        className={`h-auto py-2 flex flex-col ${tone === t.id ? 'bg-purple-600 hover:bg-purple-700' : ''}`}
+                        className={`h-auto py-2 flex flex-col ${tone === t.id ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                         onClick={() => setTone(t.id)}
                       >
                         <span className="text-lg mb-1">{t.icon}</span>
@@ -794,7 +794,7 @@ export default function SocialMediaPostCreator() {
                         key={cta.id}
                         variant={ctaType === cta.id ? 'default' : 'outline'}
                         size="sm"
-                        className={`h-auto py-2 flex flex-col items-start text-left ${ctaType === cta.id ? 'bg-purple-600 hover:bg-purple-700' : ''}`}
+                        className={`h-auto py-2 flex flex-col items-start text-left ${ctaType === cta.id ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                         onClick={() => setCtaType(cta.id)}
                       >
                         <span className="font-medium text-xs">{cta.name}</span>
@@ -844,7 +844,7 @@ export default function SocialMediaPostCreator() {
                         <Button
                           key={len.id}
                           variant={postLength === len.id ? 'default' : 'outline'}
-                          className={`h-auto py-2 flex flex-col ${postLength === len.id ? 'bg-purple-600 hover:bg-purple-700' : ''}`}
+                          className={`h-auto py-2 flex flex-col ${postLength === len.id ? 'bg-sunrise-600 hover:bg-sunrise-700' : ''}`}
                           onClick={() => setPostLength(len.id)}
                         >
                           <span className="font-medium">{len.name}</span>
@@ -896,7 +896,7 @@ export default function SocialMediaPostCreator() {
             <CreditCostBadge toolId="linkedin-posts" />
             <Button 
               size="lg" 
-              className={`flex-1 bg-gradient-to-r ${selectedPlatform?.color || 'from-purple-600 to-pink-600'} hover:opacity-90 h-14 text-lg`}
+              className={`flex-1 bg-gradient-to-r ${selectedPlatform?.color || 'from-sunrise-600 to-sunrise-500'} hover:opacity-90 h-14 text-lg`}
               onClick={handleGenerate}
               disabled={generating || !topic}
             >

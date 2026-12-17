@@ -735,7 +735,7 @@ Nice to have:
             <CreditCostBadge toolId="job-matcher" />
             <Button 
               size="lg" 
-              className="flex-1 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 h-14 text-lg"
+              className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600 h-14 text-lg"
               onClick={handleAnalyze}
               disabled={analyzing || !resumeText || !jobDescription}
             >
@@ -781,7 +781,7 @@ Nice to have:
                 </button>
                 <button 
                   onClick={goToCoverLetter}
-                  className="bg-white p-4 rounded-lg hover:shadow-md transition-all hover:-translate-y-1 cursor-pointer text-left border-2 border-transparent hover:border-purple-300 group"
+                  className="bg-white p-4 rounded-lg hover:shadow-md transition-all hover:-translate-y-1 cursor-pointer text-left border-2 border-transparent hover:border-sunrise-300 group"
                 >
                   <div className="text-2xl mb-2">✉️</div>
                   <p className="font-medium group-hover:text-purple-600">Write Cover Letter</p>

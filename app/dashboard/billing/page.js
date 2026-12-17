@@ -376,7 +376,7 @@ function BillingPageContent() {
                 </Badge>
               )}
               <Link href="/pricing">
-                <Button className={plan === 'free' ? 'bg-gradient-to-r from-purple-500 to-pink-500' : ''}>
+                <Button className={plan === 'free' ? 'bg-gradient-to-r from-sunrise-600 to-sunrise-500' : ''}>
                   {plan === 'free' ? 'Upgrade Now' : 'Manage Plan'}
                 </Button>
               </Link>

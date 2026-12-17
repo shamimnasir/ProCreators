@@ -177,7 +177,7 @@ function LoginPageContent() {
                 </div>
               </div>
               
-              <Button type="submit" className="w-full bg-gradient-to-r from-purple-600 to-purple-500 hover:from-purple-700 hover:to-purple-600 text-white shadow-lg rounded-xl" disabled={loading}>
+              <Button type="submit" className="w-full bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600 text-white shadow-lg rounded-xl" disabled={loading}>
                 {loading ? (
                   <Loader2 className="h-4 w-4 animate-spin mr-2" />
                 ) : (

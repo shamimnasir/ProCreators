@@ -161,7 +161,7 @@ function ContentBlock({ block }) {
           <h2 className="text-2xl font-bold mb-2">{content.title}</h2>
           <p className="mb-4 opacity-90">{content.subtitle}</p>
           {content.buttonText && (
-            <button className="px-6 py-3 bg-white text-indigo-600 rounded-lg font-semibold hover:bg-gray-100 transition">
+            <button className="px-6 py-3 bg-white text-sunrise-600 rounded-lg font-semibold hover:bg-gray-100 transition">
               {content.buttonText}
             </button>
           )}

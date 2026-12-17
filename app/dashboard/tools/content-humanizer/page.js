@@ -402,8 +402,8 @@ export default function ContentHumanizerPage() {
                     onClick={() => setHumanizationLevel(level.id)}
                     className={`p-3 rounded-lg border-2 text-left transition-all ${
                       humanizationLevel === level.id
-                        ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
-                        : 'border-muted hover:border-purple-300'
+                        ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
+                        : 'border-muted hover:border-sunrise-300'
                     }`}
                   >
                     <div className="text-xl mb-1">{level.icon}</div>
@@ -436,8 +436,8 @@ export default function ContentHumanizerPage() {
                     onClick={() => setWritingTone(tone.id)}
                     className={`p-2 rounded-lg border text-center transition-all ${
                       writingTone === tone.id
-                        ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
-                        : 'border-muted hover:border-purple-300'
+                        ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
+                        : 'border-muted hover:border-sunrise-300'
                     }`}
                   >
                     <div className="text-lg">{tone.icon}</div>
@@ -520,7 +520,7 @@ export default function ContentHumanizerPage() {
                 <Button 
                   onClick={humanizeText} 
                   disabled={loading || wordCount < 20}
-                  className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+                  className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                   size="lg"
                 >
                   {loading ? (
@@ -549,7 +549,7 @@ export default function ContentHumanizerPage() {
                     onClick={() => toggleTechnique(tech.id)}
                     className={`p-2 rounded-lg border text-left text-xs transition-all ${
                       enabledTechniques.includes(tech.id)
-                        ? 'border-purple-500 bg-purple-50 dark:bg-purple-950/30'
+                        ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30'
                         : 'border-muted opacity-60 hover:opacity-100'
                     }`}
                   >
@@ -694,7 +694,7 @@ export default function ContentHumanizerPage() {
                   <RefreshCw className="h-4 w-4 mr-2" /> Start Over
                 </Button>
                 <Button 
-                  className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600"
+                  className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500"
                   onClick={refineAgain}
                 >
                   <Wand2 className="h-4 w-4 mr-2" /> Humanize Again

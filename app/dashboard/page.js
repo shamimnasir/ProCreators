@@ -249,7 +249,7 @@ export default function DashboardPage() {
             </div>
             <div className="flex gap-3">
               <Link href="/dashboard/tools/ai-video-studio">
-                <Button className="bg-white text-purple-700 hover:bg-white/90 shadow-lg">
+                <Button className="bg-white text-sunrise-700 hover:bg-white/90 shadow-lg">
                   <Play className="h-4 w-4 mr-2" />
                   Create Now
                 </Button>
@@ -530,7 +530,7 @@ export default function DashboardPage() {
                 Get unlimited AI generations, priority support, and exclusive tools.
               </p>
               <Link href="/pricing">
-                <Button className="w-full bg-white text-purple-700 hover:bg-white/90">
+                <Button className="w-full bg-white text-sunrise-700 hover:bg-white/90">
                   View Plans
                 </Button>
               </Link>

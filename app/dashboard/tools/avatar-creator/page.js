@@ -250,7 +250,7 @@ export default function AvatarCreatorPage() {
 
               <Button 
               size="lg" 
-              className="flex-1 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600" 
+              className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600" 
               onClick={handleGenerate} 
               disabled={generating}
             >

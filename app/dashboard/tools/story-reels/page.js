@@ -1571,7 +1571,7 @@ export default function StoryReelsPage({
                 <Button 
                   onClick={handleGenerateScript} 
                   disabled={scriptLoading}
-                  className="h-12 text-base bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700"
+                  className="h-12 text-base bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                 >
                   {scriptLoading ? (
                     <><Loader2 className="mr-2 h-5 w-5 animate-spin" /> Generating...</>
@@ -1694,7 +1694,7 @@ export default function StoryReelsPage({
                     <Button 
                       onClick={handleGenerateScenePrompts} 
                       disabled={generatingPrompts}
-                      className="w-full h-12 text-base bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+                      className="w-full h-12 text-base bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                     >
                       {generatingPrompts ? (
                         <><Loader2 className="mr-2 h-5 w-5 animate-spin" /> Creating Scenes...</>

@@ -1208,7 +1208,7 @@ export default function FlashcardMakerPage() {
 
             <div className="flex items-center gap-4">
               <CreditCostBadge toolId="learning-cards" />
-              <Button onClick={generateWithAI} disabled={loading || !aiTopic.trim()} className="flex-1 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700">
+              <Button onClick={generateWithAI} disabled={loading || !aiTopic.trim()} className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600">
                 {loading ? (
                   <><Loader2 className="mr-2 h-4 w-4 animate-spin" /> Generating...</>
                 ) : (

@@ -445,7 +445,7 @@ CONTENT:`
               <button
                 onClick={() => setSelectedModel('nano-banana')}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-                  selectedModel === 'nano-banana' ? 'bg-white text-indigo-600' : 'hover:bg-white/10'
+                  selectedModel === 'nano-banana' ? 'bg-white text-sunrise-600' : 'hover:bg-white/10'
                 }`}
               >
                 <Play className="h-4 w-4 inline mr-1" />
@@ -454,7 +454,7 @@ CONTENT:`
               <button
                 onClick={() => setSelectedModel('nano-banana-pro')}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-                  selectedModel === 'nano-banana-pro' ? 'bg-white text-indigo-600' : 'hover:bg-white/10'
+                  selectedModel === 'nano-banana-pro' ? 'bg-white text-sunrise-600' : 'hover:bg-white/10'
                 }`}
               >
                 <Play className="h-4 w-4 inline mr-1" />
@@ -527,8 +527,8 @@ CONTENT:`
                           onClick={() => setSelectedPlatform(platform.id)}
                           className={`p-2.5 rounded-xl border-2 text-center transition-all hover:scale-105 ${
                             selectedPlatform === platform.id 
-                              ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30 shadow-lg' 
-                              : 'border-border hover:border-indigo-300'
+                              ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30 shadow-lg' 
+                              : 'border-border hover:border-sunrise-300'
                           }`}
                         >
                           <span className="text-xl block mb-0.5">{platform.icon}</span>
@@ -549,8 +549,8 @@ CONTENT:`
                           onClick={() => setSelectedStyle(style.id)}
                           className={`p-2 rounded-xl border-2 text-center transition-all hover:scale-105 ${
                             selectedStyle === style.id 
-                              ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30' 
-                              : 'border-border hover:border-indigo-300'
+                              ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30' 
+                              : 'border-border hover:border-sunrise-300'
                           }`}
                           title={style.description}
                         >
@@ -574,8 +574,8 @@ CONTENT:`
                           }}
                           className={`px-3 py-2 rounded-lg border-2 text-xs font-medium transition-all ${
                             selectedTemplate === template.id 
-                              ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30' 
-                              : 'border-border hover:border-indigo-300'
+                              ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30' 
+                              : 'border-border hover:border-sunrise-300'
                           }`}
                         >
                           {template.emoji} {template.name}
@@ -624,7 +624,7 @@ CONTENT:`
                     <Button 
                       onClick={generateCoverImage} 
                       disabled={isLoading || (!topic.trim() && !brandName.trim())}
-                      className="flex-1 h-12 text-lg bg-gradient-to-r from-indigo-500 to-violet-500 hover:from-indigo-600 hover:to-violet-600"
+                      className="flex-1 h-12 text-lg bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                       size="lg"
                     >
                       {isLoading ? (
@@ -696,8 +696,8 @@ CONTENT:`
                           onClick={() => setSelectedPlatform(platform.id)}
                           className={`p-2 rounded-lg border-2 text-center ${
                             selectedPlatform === platform.id 
-                              ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30' 
-                              : 'border-border hover:border-indigo-300'
+                              ? 'border-sunrise-500 bg-sunrise-50 dark:bg-sunrise-950/30' 
+                              : 'border-border hover:border-sunrise-300'
                           }`}
                         >
                           <span className="text-lg block">{platform.icon}</span>
@@ -720,7 +720,7 @@ CONTENT:`
                   <Button 
                     onClick={handleEditImage} 
                     disabled={isLoading || !uploadedImage}
-                    className="w-full h-12 text-lg bg-gradient-to-r from-indigo-500 to-violet-500 hover:from-indigo-600 hover:to-violet-600"
+                    className="w-full h-12 text-lg bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                     size="lg"
                   >
                     {isLoading ? (
@@ -806,7 +806,7 @@ CONTENT:`
                     <button
                       key={item.id}
                       onClick={() => setGeneratedImage(item.url)}
-                      className="aspect-video rounded-lg overflow-hidden border-2 border-transparent hover:border-indigo-500 transition-all"
+                      className="aspect-video rounded-lg overflow-hidden border-2 border-transparent hover:border-sunrise-500 transition-all"
                     >
                       <img 
                         src={item.url} 

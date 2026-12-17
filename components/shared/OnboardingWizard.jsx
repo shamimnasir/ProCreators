@@ -176,8 +176,8 @@ export function OnboardingWizard({ onComplete }) {
                       onClick={() => toggleType(type.id)}
                       className={`relative p-4 rounded-xl border-2 text-left transition-all duration-200 ${
                         isSelected 
-                          ? 'border-purple-500 bg-purple-500/10 shadow-lg shadow-purple-500/20' 
-                          : 'border-border hover:border-purple-500/50 hover:bg-muted/50'
+                          ? 'border-sunrise-500 bg-sunrise-500/10 shadow-lg shadow-sunrise-500/20' 
+                          : 'border-border hover:border-sunrise-500/50 hover:bg-muted/50'
                       }`}
                     >
                       {isSelected && (
@@ -203,7 +203,7 @@ export function OnboardingWizard({ onComplete }) {
                 <Button 
                   onClick={() => setStep(2)}
                   disabled={selectedTypes.length === 0}
-                  className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600"
+                  className="bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                 >
                   Show My Tools
                   <ArrowRight className="h-4 w-4 ml-2" />
@@ -256,7 +256,7 @@ export function OnboardingWizard({ onComplete }) {
                 </Button>
                 <Button 
                   onClick={handleComplete}
-                  className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600"
+                  className="bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                 >
                   Go to Dashboard
                   <ArrowRight className="h-4 w-4 ml-2" />

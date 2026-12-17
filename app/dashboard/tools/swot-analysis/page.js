@@ -525,7 +525,7 @@ export default function SwotAnalysisPage() {
                         onClick={handleGenerate}
                         disabled={generating || !subjectName}
                         size="lg"
-                        className="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+                        className="flex-1 bg-gradient-to-r from-sunrise-600 to-sunrise-500 hover:from-sunrise-700 hover:to-sunrise-600"
                       >
                         {generating ? (
                           <><Loader2 className="h-5 w-5 mr-2 animate-spin" /> Analyzing...</>
